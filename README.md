@@ -1,4 +1,4 @@
-#🧠 NeuroRest AI: Intelligent Sleep Apnea & Stress Risk Analyzer
+🧠 NeuroRest AI: Intelligent Sleep Apnea & Stress Risk Analyzer
 
 NeuroRest AI is an end-to-end deep learning system designed to analyze sleep health and predict stress levels using physiological and lifestyle data. The project leverages a PyTorch-based Multi-Task Neural Network to simultaneously perform:
 
