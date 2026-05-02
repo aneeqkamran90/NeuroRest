@@ -48,3 +48,47 @@ https://huggingface.co/spaces/ZohaSarwar/NeuroRest-AI
 ---
 
 ## 🧱 System Architecture  
+Data Layer → Preprocessing → Multi-Task Neural Network → Gradio Interface
+
+
+- **Input:** 11 health & lifestyle features  
+- **Backbone:** Fully Connected Layers (128 → 64 → 32)  
+- **Outputs:**  
+  - Classification Head (Sleep Disorder)  
+  - Regression Head (Stress Level)  
+
+---
+
+## 📊 Model Performance  
+
+- **Classification Accuracy:** 66.67%  
+- **R² Score (Stress Prediction):** 0.8286  
+- **RMSE:** 0.7331  
+
+---
+
+## ⚠️ Challenges & Improvements  
+
+- Prevented data leakage by removing target variables from inputs  
+- Improved convergence using feature scaling and BatchNorm  
+- Balanced multi-task loss for stable joint learning  
+
+---
+
+## 🛠️ Tech Stack  
+
+- **Python, PyTorch** – Model development  
+- **Scikit-learn, Pandas, NumPy** – Data processing  
+- **Gradio** – Interface  
+- **Hugging Face Spaces** – Deployment  
+
+---
+
+## 👥 Contributors  
+
+- Aneeq Kamran  
+- Eliza Nadeem  
+- Rahmeen Nabeel  
+- Zoha Sarwar  
+
+---
